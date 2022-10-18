@@ -35,11 +35,9 @@ A search form can be submitted to filter posts via matching keyword i.e. search 
 If user selects on a single post, there are buttons to delete post or edit (optional).
 
 Components likely to need:
-Home
-Register
-Single Post
-Profile
-Log in/Log Out
+Home, Header, Register, Log in/Log Out, Profile, Single Post
+
+
 
 
 
