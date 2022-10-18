@@ -30,7 +30,16 @@ The URL also updates with the route of the profile component, i.e. "https://loca
 The Profile page contains messages and posts with attributes to modify create and delete posts.
 
 **Posts**
+New posts can be created upon submit, with a Header for "Add New Post" and a "Create" button. Form inputs include Title, Description, Price, and location. Not all inputs need to be filled in order to create post. Pop up window states post was successful with input of Title.
 A search form can be submitted to filter posts via matching keyword i.e. search "pups" that matches post description.
+If user selects on a single post, there are buttons to delete post or edit (optional).
+
+Components likely to need:
+Home
+Register
+Single Post
+Profile
+Log in/Log Out
 
 
 
