@@ -35,7 +35,7 @@ A search form can be submitted to filter posts via matching keyword i.e. search 
 If user selects on a single post, there are buttons to delete post or edit (optional).
 
 Components potentially:
-Home, Header, Register, Log in/Log Out, Profile, Single Post
+Home, Header, Register, Log in/Log Out, Profile, Single Post, Messages
 
 It may be an opportunity to add a loading spinner component in the parent CSS.
 Resource for loading spinner in React: [https://contactmentor.com/how-to-add-loading-spinner-react-js/](https://contactmentor.com/how-to-add-loading-spinner-react-js/)
