@@ -35,7 +35,7 @@ New posts can be created upon submit, with a Header for "Add New Post" and a "Cr
 A search form can be submitted to filter posts via matching keyword i.e. search "pups" that matches post description.
 If user selects on a single post, there are buttons to delete post or edit (optional).
 
-Components potentially:
+Components potentially used:
 Home, Header, Register, Log in/Log Out, Profile, Posts, Single Post, Messages
 
 It may be an opportunity to add a loading spinner component in the parent CSS.
