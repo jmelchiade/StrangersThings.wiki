@@ -34,8 +34,11 @@ New posts can be created upon submit, with a Header for "Add New Post" and a "Cr
 A search form can be submitted to filter posts via matching keyword i.e. search "pups" that matches post description.
 If user selects on a single post, there are buttons to delete post or edit (optional).
 
-Components likely to need:
+Components potentially:
 Home, Header, Register, Log in/Log Out, Profile, Single Post
+
+It may be an opportunity to add a loading spinner component in the parent CSS.
+Resource for loading spinner in React: [https://contactmentor.com/how-to-add-loading-spinner-react-js/](https://contactmentor.com/how-to-add-loading-spinner-react-js/)
 
 
 
