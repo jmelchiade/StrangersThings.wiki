@@ -2,6 +2,7 @@
 
 ## Create a "Craigslist Lite".
 Example video shared on Fullstack workshop :[https://www.youtube.com/watch?v=CmlaOaLczIc](https://www.youtube.com/watch?v=CmlaOaLczIc)
+API: [https://strangers-things.herokuapp.com/api/](https://strangers-things.herokuapp.com/api/)
 
 Create Unauthenticated and authenticated user to access Posts. 
 
