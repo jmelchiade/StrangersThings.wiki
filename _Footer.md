@@ -1,0 +1,1 @@
+![Concept layout 1](https://files.slack.com/files-pri/T024FPYBQ-F0473EEV83Y/image_10-19-22_at_7.20_pm.jpeg)
